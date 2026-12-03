@@ -36,3 +36,4 @@ use the editor.
 - Booking input rules live in `src/lib/booking.ts` and are tested in `src/test/booking.test.ts`. Why: client and server validate with the same schema.
 - Colours and radii follow Direction F tokens in `src/styles.css` (`primary` brand gold from the logo, `forest` dark surfaces, `emerald-deep` for darker gold text on light backgrounds; token names kept from the original direction). Why: light gold text on white fails contrast.
 - No owner email on booking: no verified email domain exists. Why: sends would fail; add only after a domain is verified.
+- Images that must work on external hosts are served from `public/images/`, not preview-only asset URLs. Why: Vercel does not provide Lovable's asset endpoint.
