@@ -8,7 +8,6 @@ import {
   MapPin,
   Menu,
   Phone,
-  UserRound,
   X,
 } from "lucide-react";
 import { useRef, useState } from "react";
@@ -19,6 +18,10 @@ import ortodontia from "@/assets/clinica-ortodontia.jpg.asset.json";
 import recepcao from "@/assets/clinica-recepcao.jpg.asset.json";
 import heroImg from "@/assets/hero-patient.jpg";
 import smileImg from "@/assets/smile-closeup.jpg";
+import teamPortrait1 from "@/assets/team-portrait-1.jpg";
+import teamPortrait2 from "@/assets/team-portrait-2.jpg";
+import teamPortrait3 from "@/assets/team-portrait-3.jpg";
+import teamPortrait4 from "@/assets/team-portrait-4.jpg";
 import roomImg from "@/assets/treatment-room.jpg";
 import { BookingForm } from "@/components/site/BookingForm";
 import {
@@ -72,10 +75,10 @@ const GALLERY = [
 
 // Demo placeholders: replace with the clinic's real dentists.
 const TEAM = [
-  { name: "Dr(a). Nome do Dentista", role: "Ortodontia" },
-  { name: "Dr(a). Nome do Dentista", role: "Implantologia" },
-  { name: "Dr(a). Nome do Dentista", role: "Prótese Dentária" },
-  { name: "Dr(a). Nome do Dentista", role: "Medicina Dentária Geral" },
+  { name: "Dr(a). Nome do Dentista", role: "Ortodontia", image: teamPortrait1 },
+  { name: "Dr(a). Nome do Dentista", role: "Implantologia", image: teamPortrait2 },
+  { name: "Dr(a). Nome do Dentista", role: "Prótese Dentária", image: teamPortrait3 },
+  { name: "Dr(a). Nome do Dentista", role: "Medicina Dentária Geral", image: teamPortrait4 },
 ] as const;
 
 const FAQ = [
@@ -421,8 +424,18 @@ function Team() {
             key={member.role}
             className="w-64 shrink-0 snap-start overflow-hidden rounded-[28px] bg-primary text-primary-foreground lg:w-auto lg:flex-1"
           >
-            <div className="flex aspect-[4/5] items-end justify-center bg-forest/10 pt-8">
-              <UserRound className="size-40 text-forest/35" strokeWidth={1} aria-hidden="true" />
+            <div className="relative aspect-[4/5] overflow-hidden bg-muted">
+              <img
+                src={member.image}
+                alt={`Retrato fictício de um profissional de ${member.role}`}
+                width={1152}
+                height={1440}
+                loading="lazy"
+                className="h-full w-full object-cover object-center"
+              />
+              <span className="absolute bottom-3 left-3 rounded-full bg-forest/75 px-3 py-1 text-xs font-medium text-forest-foreground backdrop-blur-md">
+                Retrato fictício
+              </span>
             </div>
             <div className="bg-card p-5 text-card-foreground">
               <p className="text-base font-semibold">{member.name}</p>
