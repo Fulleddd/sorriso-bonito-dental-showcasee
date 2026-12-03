@@ -34,5 +34,5 @@ use the editor.
 - Clinic facts (name, phone, services) live in `src/lib/clinic.ts`; pages import them. Why: one place to update when the clinic sends real data.
 - The booking form submits through `submitBooking` (`src/lib/booking.functions.ts`), which inserts into `booking_requests` with the admin client; the table has no anon/authenticated policies. Why: visitors are anonymous and must never read submissions.
 - Booking input rules live in `src/lib/booking.ts` and are tested in `src/test/booking.test.ts`. Why: client and server validate with the same schema.
-- Colours and radii follow Direction F tokens in `src/styles.css` (`primary` emerald, `forest` dark surfaces, `emerald-deep` for emerald text on light backgrounds). Why: emerald text on white fails contrast.
+- Colours and radii follow Direction F tokens in `src/styles.css` (`primary` brand gold from the logo, `forest` dark surfaces, `emerald-deep` for darker gold text on light backgrounds; token names kept from the original direction). Why: light gold text on white fails contrast.
 - No owner email on booking: no verified email domain exists. Why: sends would fail; add only after a domain is verified.

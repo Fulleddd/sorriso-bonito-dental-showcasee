@@ -80,31 +80,31 @@
 }
 
 :root {
-  /* Direction F (Dentiva): emerald + deep forest on warm off-white */
+  /* Direction F (Dentiva): brand gold (from logo) + deep warm charcoal on warm off-white */
   --radius: 1rem;
-  --background: oklch(0.978 0.004 150);
-  --foreground: oklch(0.235 0.035 175);
+  --background: oklch(0.978 0.006 90);
+  --foreground: oklch(0.24 0.02 70);
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.235 0.035 175);
+  --card-foreground: oklch(0.24 0.02 70);
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.235 0.035 175);
-  --primary: oklch(0.78 0.18 160);
-  --primary-foreground: oklch(0.2 0.035 175);
-  --secondary: oklch(0.95 0.008 150);
-  --secondary-foreground: oklch(0.235 0.035 175);
-  --muted: oklch(0.95 0.008 150);
-  --muted-foreground: oklch(0.44 0.025 170);
-  --accent: oklch(0.94 0.05 160);
-  --accent-foreground: oklch(0.235 0.035 175);
+  --popover-foreground: oklch(0.24 0.02 70);
+  --primary: oklch(0.82 0.09 88);
+  --primary-foreground: oklch(0.22 0.02 70);
+  --secondary: oklch(0.95 0.01 88);
+  --secondary-foreground: oklch(0.24 0.02 70);
+  --muted: oklch(0.95 0.01 88);
+  --muted-foreground: oklch(0.45 0.02 75);
+  --accent: oklch(0.94 0.04 88);
+  --accent-foreground: oklch(0.24 0.02 70);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.9 0.01 160);
-  --input: oklch(0.9 0.01 160);
-  --ring: oklch(0.78 0.18 160);
-  --forest: oklch(0.235 0.035 175);
-  --forest-foreground: oklch(0.985 0.004 150);
-  --forest-muted: oklch(0.82 0.02 165);
-  --emerald-deep: oklch(0.5 0.13 160);
+  --border: oklch(0.9 0.015 88);
+  --input: oklch(0.9 0.015 88);
+  --ring: oklch(0.82 0.09 88);
+  --forest: oklch(0.24 0.02 70);
+  --forest-foreground: oklch(0.985 0.006 90);
+  --forest-muted: oklch(0.84 0.03 85);
+  --emerald-deep: oklch(0.52 0.09 75);
   --star: oklch(0.82 0.16 85);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
